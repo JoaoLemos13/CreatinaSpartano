@@ -5,9 +5,7 @@
     box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {    .hero {   
-         background-color: #000000 !important; /* Cor de fundo desejada para o modo escuro */      
-           color: #ff0000 !important; /* Cor do texto desejada para o modo escuro */    }}
+
 
 :root {
     --primary-color: #FF6600;
@@ -1426,14 +1424,14 @@ html {
 }
 
 /* Dark mode support */
-@media (prefers-color-scheme: dark) {
+/*@media (prefers-color-scheme: dark) {
     :root {
         --white: #1a1a1a;
         --gray-100: #2a2a2a;
         --gray-200: #3a3a3a;
         --black: #ffffff;
     }
-}
+} /*
 
 /* Print styles */
 @media print {
